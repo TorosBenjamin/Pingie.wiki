@@ -1,4 +1,4 @@
-# Project Architecture
+
 Pingie follows a **modular architecture**, separating concerns into distinct .NET projects. Three `dontet-9` class libraries and the main maui `dotnet-9-android` project.
 
 ## Projects Overview
