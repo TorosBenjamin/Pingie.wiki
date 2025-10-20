@@ -7,10 +7,10 @@ Pingie is an open-source Android application designed for monitoring devices and
 ## **Features**
 
 - Real-time server pinging and monitoring
-- Ping devices through ip address
-- Ping sev ices by hostname or url and port
-- Detailed response data analasys
-- Modern clean Ui
+- Ping Devices through IP address
+- Ping Services by hostname or URL and port
+- Detailed response data analysis
+- Modern clean UI
 
 ## **Getting started**
 
